@@ -24,6 +24,7 @@ This file defines the expected behavior and functional scope of the package. It 
   - copy
   - paste
 - Keep collection indexes, ids, and full names synchronized when nodes move or duplicate.
+- Give a new node the next index of the collection's direct child nodes. Ignore the nodes of nested collections.
 - Update action button visibility after collection changes.
 - Scroll newly added or inserted nodes into view.
 - Propagate current input values into HTML before moving nodes, including the checked state of checkboxes and of every radio in the changed group.
