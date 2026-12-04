@@ -661,7 +661,7 @@ function duplicateCollectionNode(collection, node) {
 }
 
 function getCollectionLastIndex(collection) {
-    const nodeList = collection.querySelectorAll('[data-collection=node]');
+    const nodeList = collection.querySelectorAll(':scope > [data-collection=node]');
 
     if (!nodeList.length) {
         return -1;
